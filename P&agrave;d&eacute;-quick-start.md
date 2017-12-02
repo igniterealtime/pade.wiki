@@ -1,5 +1,3 @@
-# P&agrave;d&eacute; quick start
-
 P&agrave;d&eacute; will fetch the logged in user's contact roster as well as all the bookmarks configured for the user. To see, the contacts, conference rooms and web page urls, right click on the Openfire icon.
 
 <img width="320" src="https://discourse.igniterealtime.org/uploads/default/original/2X/d/d23c2faf64f4f869793ba906a0f789af7b4bde09.png" />
